@@ -44,7 +44,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=donut&theme=ambient_gradient&hide_title=true&exclude_repo=banner&hide=pascal,pawn,assembly&locale=cn
+          options: username=${{ github.repository_owner }}&layout=donut&theme=ambient_gradient&hide_title=true&exclude_repo=banner&hide=pascal,pawn,assembly,HTML&locale=cn
           path: images/top-langs.svg
           token: ${{ secrets.PROFILE_STATS_PAT }}
           core_version: 2.3.1
