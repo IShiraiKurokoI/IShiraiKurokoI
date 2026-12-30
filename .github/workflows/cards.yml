@@ -15,6 +15,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: default
     steps:
       - name: Check PAT configuration
         env:
